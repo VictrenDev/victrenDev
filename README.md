@@ -1,7 +1,7 @@
 <h1 align="center">👨‍💻 Victren</h1>
 
 <p align="center">
-  Passionate <strong>Web Developer</strong> & <strong>Electronic Engineer</strong> | Lifelong Learner | Based in Port Harcourt, Nigeria 🇳🇬
+  <strong>Full-Stack Web Developer</strong> & <strong>Electronic Engineer</strong> | Lifelong Learner | Based in Nigeria 🇳🇬
 </p>
 
 <p align="center">
@@ -20,19 +20,16 @@
 
 ## 🚀 About Me
 
-Hi, I'm a passionate and experienced Web Developer with a strong command of modern web technologies and frameworks. I specialize in building responsive, high-performance websites and applications that deliver real value to users and businesses alike.
+I'm a full-stack web developer with a strong command of modern web technologies — from pixel-perfect frontends to scalable backend APIs. I also hold a background in Electrical and Computer Engineering, which gives me a unique edge when building products that bridge software and hardware.
 
-  💻 Fluent in both frontend and backend development
+- 💻 Fluent in both frontend and backend development
+- 🔧 Skilled in React, Next.js, Node.js, NestJS, and more
+- 🏗️ Building robust REST APIs and scalable server-side applications
+- 🚀 Continuously learning and exploring new tools and best practices
+- 🤝 Effective team collaborator with experience in cross-functional teams
+- 🌍 Open to remote opportunities worldwide
 
-  🔧 Skilled in HTML, CSS, JavaScript, React, Node.js, and more
-
-  🚀 Continuously learning and exploring new tools, best practices, and technologies
-
-  🤝 Effective team collaborator, with experience working in diverse, cross-functional teams
-
-  🌍 Open to remote opportunities worldwide — ready to bring ideas to life for clients everywhere
-
-I take pride in writing clean, maintainable code and adapting quickly to new challenges. Whether you're building from scratch or need help improving an existing project, I'm excited to contribute and grow alongside your vision.
+I take pride in writing clean, maintainable code and adapting quickly to new challenges. Whether you're building from scratch or improving an existing product, I'm excited to contribute and grow alongside your vision.
 
 ---
 
@@ -50,6 +47,7 @@ I take pride in writing clean, maintainable code and adapting quickly to new cha
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 
 ### 🗄️ Databases & Authentication
 
@@ -68,24 +66,29 @@ I take pride in writing clean, maintainable code and adapting quickly to new cha
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
 ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=flat&logo=sanity&logoColor=white)
 
+### 📱 Mobile (Personal & Engineering Projects)
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+
+---
+
 ## 🧠 What I Bring to a Team
 
 - 💬 Clear communicator and collaborative teammate
 - 🧩 Creative problem-solver with strong debugging skills
 - ⚙️ Efficient in writing clean, scalable, and maintainable code
-- 🎯 Focused on shipping user-centered products and continuous improvement
+- 🏗️ Experienced in architecting both REST APIs and full-stack applications
+- 🎯 Focused on shipping user-centered products with continuous improvement
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VictrenDevr&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictrenDev&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" width="48%" />
 </p>
-
-
-
 
 ---
 
@@ -93,7 +96,7 @@ I take pride in writing clean, maintainable code and adapting quickly to new cha
 
 | Project | Description |
 |--------|-------------|
-| 🎓 [CGPA Calculator](https://cgpa-calculator-kappa.vercel.app) | A SaaS platform for students to manage their academic records, predict GPA, and track progress |
+| 🎓 [CGPA Calculator](https://cgpa-calculator-kappa.vercel.app) | A SaaS platform for students to manage academic records, predict GPA, and track progress |
 
 ---
 
@@ -102,8 +105,6 @@ I take pride in writing clean, maintainable code and adapting quickly to new cha
 - 🔗 [LinkedIn](https://linkedin.com/in/victor-odoi)
 - 📧 victorodoi741@gmail.com
 
-
 ---
 
-> “Great software is built not just with skill, but with purpose and collaboration.”
-
+> "Great software is built not just with skill, but with purpose and collaboration."
